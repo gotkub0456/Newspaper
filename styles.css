@@ -151,4 +151,9 @@ blockquote {
     blockquote {
         display: block;
     }
+    .secondary-article figure {
+        height: 100% ;
+        display: flex; 
+        border: 2px solid;
+    }
 }
