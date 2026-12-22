@@ -134,9 +134,9 @@ blockquote {
     .small-article2 { grid-area: small-article2;}
     .small-article3 { grid-area: small-article3;}
 
-    img {
-        width: 400px;
-        height: 350px; 
+    img { 
+        width: 100%; 
+        height: auto; 
         object-fit: cover; 
     }
     figure {
@@ -146,6 +146,7 @@ blockquote {
     img:not(.desktop) {
         display: block;
         margin: auto auto;
+
     }
     blockquote {
         display: block;
